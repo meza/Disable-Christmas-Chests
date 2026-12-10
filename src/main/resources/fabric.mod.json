@@ -17,7 +17,7 @@
   "environment": "client",
   "entrypoints": {
     "client": [
-      "gg.meza.DisableChristmasChestsMod"
+      "gg.meza.fabric.FabricClientEntrypoint"
     ]
   },
   "mixins": [

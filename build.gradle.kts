@@ -31,6 +31,14 @@ modSettings {
     )
 }
 
+if (mod.isForge) {
+    loom {
+        forge {
+            mixinConfig("disablechristmaschests-client.mixins.json")
+        }
+    }
+}
+
 dependencies {
     implementation(libs.configbuilder)
     include(libs.configbuilder)
