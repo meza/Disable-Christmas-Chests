@@ -1,4 +1,7 @@
 import gg.meza.stonecraft.mod
+import me.modmuss50.mpp.platforms.curseforge.Curseforge
+import me.modmuss50.mpp.platforms.modrinth.Modrinth
+import me.modmuss50.mpp.platforms.modrinth.ModrinthEnvironment.CLIENT_ONLY
 
 plugins {
     id("gg.meza.stonecraft")
@@ -29,6 +32,15 @@ modSettings {
                 else -> "logoFile"
             },
     )
+}
+
+publishMods {
+    platforms.withType<Curseforge>().configureEach {
+        client.set(true)
+    }
+    platforms.withType<Modrinth>().configureEach {
+        environment.set(CLIENT_ONLY)
+    }
 }
 
 if (mod.isForge) {
