@@ -39,6 +39,10 @@ Anything tagged with "enhancement" and "please-help" is open to whoever wants to
 
 Please do not combine multiple feature enhancements into a single pull request.
 
+### How to review code
+
+Start with the [code review guides](docs/reviewing-code/README.md).
+
 ### Submit Feedback
 
 The best way to send feedback is to file an issue at [issue tracker][issues].
